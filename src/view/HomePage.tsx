@@ -1,5 +1,5 @@
 
-import img4 from "../assets/moi.png";
+import img4 from "../assets/moi.jpg";
 
 import { Link} from "react-router-dom";
 import { useTranslation } from "react-i18next";
