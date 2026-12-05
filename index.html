@@ -2,11 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/Cv-Portfolio-React/logo.png" />
+    <link rel="icon" type="image/png" href="/Cv-Portfolio-React/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio/CV | Maxime Collette Poujol </title>
-    <script type="module" crossorigin src="/Cv-Portfolio-React/assets/index-B8gFTCiU.js"></script>
-    <link rel="stylesheet" crossorigin href="/Cv-Portfolio-React/assets/index-gd02sTBp.css">
+    <script>
+      (function (location) {
+        if (location.search[1] === '/') {
+          var decoded = location.search.slice(1).split('&').map(function (segment) {
+            return segment.replace(/~and~/g, '&');
+          }).join('?');
+          window.history.replaceState(
+            null,
+            '',
+            location.pathname.slice(0, -1) + decoded + location.hash
+          );
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/Cv-Portfolio-React/assets/index-D6MMGgRB.js"></script>
+    <link rel="stylesheet" crossorigin href="/Cv-Portfolio-React/assets/index-BPuPbbC7.css">
   </head>
   <body>
     <div id="root"></div>
