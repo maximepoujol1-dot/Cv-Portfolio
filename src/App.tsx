@@ -39,9 +39,9 @@ function App() {
           >
             <Routes location={location}>
               <Route path="/" element={<HomePage />} />
-              <Route path="/Portfolio" element={<PortfolioPage />} />
-              <Route path="/Cv" element={<CvPage />} />
-              <Route path="/Contact" element={<ContactPage />} />
+              <Route path="/portfolio" element={<PortfolioPage />} />
+              <Route path="/cv" element={<CvPage />} />
+              <Route path="/contact" element={<ContactPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </motion.div>
