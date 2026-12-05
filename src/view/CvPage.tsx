@@ -75,10 +75,10 @@ const hobbies = [
 const Experience = [
   {
     id: 1,
-    name: 'cv.upcoming',
+    name: 'cv.ynovAmbassador',
     image: '/favicon.svg',
-    message: 'cv.experienceDescription',
-    date: 'cv.future'
+    message: 'cv.ynovAmbassadorDescription',
+    date: 'cv.ynovAmbassadorDate'
   }
 ]
 
@@ -140,6 +140,7 @@ const CvPage = () => {
                 style="bg-transparent shadow-none" 
                 titleStyle={'text-4xl mb-1 font-bold'} 
                 >
+                <p>{t('cv.ynovAmbassadorLocation')}</p>
                 <p>{t(item.message)}</p>
               </Hero>
             ))}

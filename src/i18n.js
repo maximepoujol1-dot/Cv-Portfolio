@@ -117,10 +117,12 @@ i18n
             ynovDate: "2025 - aujourd’hui",
             ynovDescription:
               "Je suis Maxime Collette Poujol, étudiant en informatique et développeur junior. Curieux et motivé, j’aime apprendre de nouvelles technologies, développer des projets et résoudre des problèmes. Je souhaite aujourd’hui mettre mes compétences en pratique et continuer à progresser dans le domaine de l’informatique.",
-            upcoming: "À venir",
-            future: "Futur",
-            experienceDescription:
-              "Je suis actuellement un développeur junior qui cherche une alternance ou un stage. Mon but est d’approfondir mes compétences dans plusieurs domaines et de m’immerger dans le contexte professionnel en entreprise. J’ai hâte de pouvoir travailler avec vous !",
+            ynovAmbassador: "Ynov Bordeaux",
+            ynovAmbassadorDate: "sept. 2025 - aujourd’hui · 1 an 4 mois",
+            ynovAmbassadorLocation:
+              "Bordeaux, Nouvelle-Aquitaine, France · Sur site",
+            ynovAmbassadorDescription:
+              "Je suis ambassadeur chez Ynov depuis maintenant plus d'un an. Mon rôle est de représenter l'école et la filière informatique au cours de divers événements, comme les journées portes ouvertes ou les salons de l'étudiant. C'est un rôle axé sur la communication, la représentation, l'organisation et le travail en équipe. Il m'a permis de développer des compétences de cet ordre-là.",
             videoGames: "Jeux vidéo",
             cinema: "Cinéma",
             history: "Histoire",
@@ -272,10 +274,12 @@ i18n
             ynovDate: "2025 - present",
             ynovDescription:
               "I’m Maxime Collette Poujol, a computer science student and junior developer. Curious and motivated, I enjoy learning new technologies, building projects, and solving problems. I’m now looking to put my skills into practice and continue growing in the field of computer science.",
-            upcoming: "Coming soon",
-            future: "Future",
-            experienceDescription:
-              "I’m currently a junior developer looking for a work-study placement or internship. My goal is to deepen my skills in several areas and gain experience in a professional company environment. I look forward to working with you!",
+            ynovAmbassador: "Ynov Bordeaux",
+            ynovAmbassadorDate: "Sep 2025 - Present · 1 yr 4 mos",
+            ynovAmbassadorLocation:
+              "Bordeaux, Nouvelle-Aquitaine, France · On-site",
+            ynovAmbassadorDescription:
+              "I have been an ambassador at Ynov for over a year. My role is to represent the school and its computer science program at various events, such as open days and student fairs. The role focuses on communication, representation, organization, and teamwork, and has helped me develop skills in these areas.",
             videoGames: "Video games",
             cinema: "Cinema",
             history: "History",
